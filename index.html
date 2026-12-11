@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Programa UiFlou para profesionales de La Segunda ART</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Roboto+Condensed:wght@300;400;700&family=Roboto+Mono:wght@500&display=swap">
+<style>
+:root{--turq:#00EFE3;--blue:#01B8FE;--black:#212121;--bg:#141414;--line:rgba(255,255,255,.12);--text:rgba(255,255,255,.8)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.6 "Roboto Condensed","Arial Narrow",sans-serif}
+strong{color:#FFFFFF;font-weight:700}
+a{color:var(--turq)}
+header.top{position:sticky;top:0;z-index:10;background:rgba(17,17,17,.92);backdrop-filter:saturate(1.2);border-bottom:1px solid var(--line)}
+header.top .in{max-width:1080px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+header.top img{height:32px;width:auto;display:block}
+header.top nav{display:flex;gap:20px;flex-wrap:wrap;font:500 14px/1 "Roboto Condensed",sans-serif}
+header.top nav a{color:rgba(255,255,255,.75);text-decoration:none}
+header.top nav a:hover{color:var(--turq)}
+.hero{border-bottom:1px solid var(--line);background:#111111}
+.hero .in{max-width:1080px;margin:0 auto;padding:88px 24px 72px}
+.tag{font:500 14px/1 "Roboto Mono",monospace;color:var(--turq);margin:0 0 20px}
+h1{font:900 56px/1.08 "Lato",sans-serif;color:#FFFFFF;margin:0;max-width:880px}
+h1 strong{background:linear-gradient(90deg,#00EFE3,#01B8FE);-webkit-background-clip:text;background-clip:text;color:transparent}
+main{max-width:1080px;margin:0 auto;padding:24px 24px 96px}
+section{padding:56px 0;border-bottom:1px solid var(--line)}
+section:last-child{border-bottom:0}
+h2{font:700 32px/1.2 "Lato",sans-serif;color:var(--turq);margin:0 0 20px}
+p{margin:0 0 16px;max-width:820px}
+p.sub{font:700 19px/1.3 "Lato",sans-serif;color:#FFFFFF;margin:32px 0 12px}
+ul,ol{margin:0 0 16px;padding-left:22px;max-width:820px}
+li{margin:0 0 8px}
+li::marker{color:var(--turq)}
+ol li::marker{font-weight:700}
+.tw{overflow-x:auto;margin:8px 0 20px;border:1px solid var(--line);border-radius:12px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th{background:var(--black);color:var(--turq);text-align:left;font:700 13px/1.3 "Roboto Condensed",sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:14px 16px;border-bottom:1px solid var(--line)}
+td{padding:14px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+td:first-child{color:#FFFFFF;font-weight:700}
+.flow{margin:8px 0 20px;padding:28px;background:#111111;border:1px solid var(--line);border-radius:12px}
+.flow .title{font:700 18px/1.3 "Lato",sans-serif;color:#FFFFFF;margin:0 0 20px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;position:relative}
+.step{background:var(--black);border:1px solid rgba(255,255,255,.18);border-radius:8px;padding:18px 14px;text-align:center;position:relative}
+.step:not(:last-child)::after{content:"→";position:absolute;right:-22px;top:50%;transform:translateY(-50%);color:rgba(255,255,255,.5);font-size:18px}
+.step.hl{border:2px solid var(--turq);background:rgba(0,239,227,.08)}
+.step b{display:block;color:#FFFFFF;font:700 16px/1.3 "Lato",sans-serif}
+.step .w{display:block;color:rgba(255,255,255,.55);font-size:14px;margin:4px 0 12px}
+.step span.l{display:block;color:#FFFFFF;font-size:15px}
+.loop{text-align:center;color:rgba(255,255,255,.6);font-size:15px;margin:20px 0 16px}
+.band{border:1px solid var(--line);background:rgba(255,255,255,.06);border-radius:8px;padding:12px;text-align:center;color:#FFFFFF}
+@media (max-width:760px){h1{font-size:38px}.steps{grid-template-columns:1fr;gap:28px}.step:not(:last-child)::after{content:"↓";right:auto;left:50%;top:auto;bottom:-24px;transform:translateX(-50%)}}
+footer{border-top:1px solid var(--line);background:#111111}
+footer .in{max-width:1080px;margin:0 auto;padding:28px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px}
+footer img{height:32px;width:auto;display:block}
+</style>
+</head>
+<body>
+<header class="top"><div class="in">
+<img src="logo-uiflou.png" alt="UiFlou">
+<nav>
+<a href="#resumen">Resumen</a>
+<a href="#recorrido">Recorrido</a>
+<a href="#media-kit">Media kit</a>
+<a href="#lanzamiento">Lanzamiento</a>
+<a href="#mensual">Encuentro mensual</a>
+<a href="#canal">Canal y métricas</a>
+</nav>
+</div></header>
+
+<div class="hero"><div class="in">
+<p class="tag">[<strong>UiFlou</strong>] × La Segunda ART</p>
+<h1>Programa <strong>UiFlou</strong> para profesionales de La Segunda ART</h1>
+</div></div>
+
+<main>
+
+<section id="resumen">
+<h2>Resumen</h2>
+<p>Proponemos un programa para que 20 profesionales de La Segunda ART (10 internos y 10 externos) integren <strong>UiFlou</strong> a su flujo de ventas, con una landing con media kit como fuente única de información. <strong>UiFlou</strong> analiza video con IA las 24 horas para detectar eventos inseguros e ineficientes, un complemento directo de la prevención que ofrece la ART. El programa arranca con un encuentro presencial de lanzamiento y sigue con un encuentro presencial por mes.</p>
+<p>La propuesta tiene cuatro piezas:</p>
+<ul>
+<li><strong>Landing con media kit:</strong> materiales, paso a paso, cómo agendar, preguntas frecuentes, novedades y casos de éxito.</li>
+<li><strong>Canal de WhatsApp:</strong> novedades semanales y avisos de nuevos materiales.</li>
+<li><strong>Lanzamiento presencial:</strong> presenta el programa, recorre la landing y explica cómo pedir material y contactarnos.</li>
+<li><strong>Encuentro presencial mensual:</strong> feedback, trabajo conjunto y grabación de casos de éxito.</li>
+</ul>
+<p>Lo que pedimos: sumar el programa al roadmap y definir responsables para la landing, el canal y los eventos.</p>
+</section>
+
+<section id="recorrido">
+<h2>Recorrido del programa</h2>
+<div class="flow" role="img" aria-label="El presencial mensual alimenta la landing y reinicia el ciclo">
+<p class="title">El presencial mensual alimenta la landing y reinicia el ciclo</p>
+<div class="steps">
+<div class="step"><b>Preparación</b><span class="w">Antes del lanzamiento</span><span class="l">Landing con media kit</span><span class="l">Comunidad de WhatsApp</span></div>
+<div class="step"><b>Lanzamiento</b><span class="w">Semana 1</span><span class="l">Presencial, 90 min</span><span class="l">Recorrido de landing</span></div>
+<div class="step"><b>Activación</b><span class="w">Semanas 2 a 4</span><span class="l">Desafío de 30 días</span><span class="l">Office hours fijas</span></div>
+<div class="step hl"><b>Presencial mensual</b><span class="w">Desde el mes 2</span><span class="l">Feedback y taller</span><span class="l">Grabación de casos</span></div>
+</div>
+<p class="loop">↻ Cada mes, el feedback y los casos actualizan la landing y el kit</p>
+<div class="band">Canal de WhatsApp: un update por semana durante todo el programa</div>
+</div>
+<p>Las tres primeras etapas ocupan el primer mes. Desde el mes 2, cada presencial genera feedback y casos que actualizan la landing, y el canal de WhatsApp acompaña todo el recorrido.</p>
+</section>
+
+<section id="media-kit">
+<h2>Media kit</h2>
+<p>La landing es el lugar donde está todo: lo que pasa en un evento o en el canal termina documentado ahí. Así nadie depende de haber estado en la reunión.</p>
+<div class="tw"><table>
+<thead><tr><th>Sección</th><th>Qué incluye</th><th>Para qué sirve</th></tr></thead>
+<tbody>
+<tr><td>Bienvenida y paso a paso</td><td>Qué es el programa, las etapas y el checklist de onboarding</td><td>Saber qué hacer primero</td></tr>
+<tr><td>Kit de venta</td><td>Argumentario de venta de <strong>UiFlou</strong>, guion de demo de 2 minutos, video de demo, folleto, presentación comercial y respuestas a objeciones</td><td>Ofrecer <strong>UiFlou</strong> en cada conversación con clientes</td></tr>
+<tr><td>Recursos de marca</td><td>Logos, piezas gráficas de <strong>UiFlou</strong> y plantillas para redes y mail</td><td>Comunicar con la imagen correcta</td></tr>
+<tr><td>Cómo agendar</td><td>Link de agenda para reuniones 1 a 1 y horario fijo de office hours</td><td>Resolver dudas sin esperar al presencial</td></tr>
+<tr><td>Pedido de material</td><td>Formulario con tipo de material, para qué cliente y fecha límite</td><td>Registrar qué se pide y detectar qué falta en el kit</td></tr>
+<tr><td>Preguntas frecuentes</td><td>Dudas de los profesionales y de sus clientes, actualizadas cada mes</td><td>Responder lo mismo una sola vez</td></tr>
+<tr><td>Novedades</td><td>Resumen mensual de lo que se mandó por WhatsApp y cambios en el kit</td><td>Tener el historial en un solo lugar</td></tr>
+<tr><td>Casos de éxito</td><td>Videos de los encuentros presenciales, con nombre y resultado</td><td>Reconocimiento y prueba social</td></tr>
+<tr><td>Calendario del programa</td><td>Fechas del lanzamiento, los presenciales y las office hours</td><td>Planificar con tiempo</td></tr>
+</tbody></table></div>
+<p>La primera versión de las preguntas frecuentes sale de las consultas del lanzamiento. Después se actualiza con lo que llega por el canal y el formulario.</p>
+</section>
+
+<section id="lanzamiento">
+<h2>Comunicación del lanzamiento presencial</h2>
+<p>El lanzamiento es un encuentro presencial de 1 hora y media: termina con cada profesional sabiendo dónde está todo y cuál es su primer paso. Arrancar en persona crea grupo desde el primer día. Antes del encuentro va un solo mail con toda la información; el día después, un resumen por el canal.</p>
+<div class="tw"><table>
+<thead><tr><th>Cuándo</th><th>Canal</th><th>Mensaje</th></tr></thead>
+<tbody>
+<tr><td>10 días antes</td><td>Mail + invitación de calendario</td><td>Un solo mail con todo: fecha, hora, lugar y cómo llegar, qué se van a llevar del encuentro y el pedido de traer una pregunta u objeción de un cliente</td></tr>
+<tr><td>1 día después</td><td>Canal de WhatsApp + landing</td><td>Fotos del encuentro, resumen de una página, link a la landing y el primer desafío</td></tr>
+</tbody></table></div>
+<p class="sub">Agenda del lanzamiento (1 hora y media)</p>
+<ol>
+<li>Llegada y café (20 min)</li>
+<li>Bienvenida y por qué este programa (5 min)</li>
+<li>UiFlou en el flujo de ventas: demo en vivo, cómo ofrecerlo y a quién (15 min)</li>
+<li>Recorrido por la landing: materiales, agenda, preguntas frecuentes (15 min)</li>
+<li>Cómo pedir material y cómo contactarnos (10 min)</li>
+<li>Preguntas y objeciones que trajeron (15 min)</li>
+<li>Primer desafío y fecha del próximo encuentro (10 min)</li>
+</ol>
+</section>
+
+<section id="mensual">
+<h2>Comunicación del encuentro presencial mensual</h2>
+<p>El presencial se hace una vez por mes, siempre el mismo día de la semana, para que nadie tenga que preguntar cuándo es. Sirve para tres cosas: escuchar feedback, trabajar juntos sobre casos reales y grabar casos de éxito.</p>
+<div class="tw"><table>
+<thead><tr><th>Cuándo</th><th>Canal</th><th>Mensaje</th></tr></thead>
+<tbody>
+<tr><td>En el lanzamiento</td><td>En el encuentro + landing</td><td>Calendario de los presenciales de los próximos 3 meses</td></tr>
+<tr><td>10 días antes</td><td>Mail + invitación de calendario</td><td>Invitación nominal con el tema del mes y el pedido de confirmar asistencia</td></tr>
+<tr><td>5 días antes</td><td>WhatsApp, mensaje individual</td><td>A quienes tienen un caso para contar: propuesta de grabarlo ese día</td></tr>
+<tr><td>2 días antes</td><td>Canal de WhatsApp</td><td>Recordatorio, dirección y "traé un caso trabado"</td></tr>
+<tr><td>3 a 5 días después</td><td>Canal de WhatsApp + landing</td><td>Video del caso de éxito, fotos y qué cambiamos con su feedback</td></tr>
+</tbody></table></div>
+<p class="sub">Formato sugerido (1 hora y media, más 10 minutos por cada profesional que vendió)</p>
+<ol>
+<li>Llegada y café (20 min)</li>
+<li>El escenario del mes: cada profesional que vendió cuenta su caso y se lleva un premio (10 min por persona)</li>
+<li>Taller sobre la objeción o el problema del mes (40 min)</li>
+<li>Feedback sobre materiales y proceso (20 min)</li>
+<li>Grabación de casos de éxito, en paralelo, en un espacio aparte (2 o 3 casos de 60 a 90 segundos)</li>
+<li>Cierre: qué cambia el mes que viene (10 min)</li>
+</ol>
+<p class="sub">El escenario del mes</p>
+<p>Es el sello del programa: en cada presencial, quien vendió <strong>UiFlou</strong> ese mes tiene 10 minutos para contar cómo lo hizo, y se lleva un premio.</p>
+<ul>
+<li><strong>Quién sube:</strong> todo profesional que cerró al menos una venta de <strong>UiFlou</strong> en el mes. Si luego son muchos evaluamos quienes hayan vendido más.</li>
+<li><strong>Qué cuenta:</strong> a qué tipo de cliente le vendió, cómo ofreció <strong>UiFlou</strong>, qué objeción superó y qué haría distinto.</li>
+<li><strong>Invitación:</strong> el último día hábil del mes, un mensaje individual por WhatsApp: "Te ganaste tu lugar en el escenario".</li>
+<li><strong>Premio:</strong> todos los que suben se llevan algo. Se graban los casos.</li>
+<li><strong>Grabación:</strong> con consentimiento, las presentaciones se graban y alimentan los casos de éxito de la landing.</li>
+</ul>
+<p>A definir: qué premios damos (reconocimiento en canales internos, premio físico, día libre, almuerzo con dirección comercial), el presupuesto y quién lo aprueba.</p>
+<p>Para grabar casos hace falta el consentimiento de cada profesional y, si se nombra a un cliente, también el del cliente.</p>
+</section>
+
+<section id="disruptivo">
+<h2>Qué lo hace disruptivo</h2>
+<p>Los 20 ya saben que fueron elegidos: el desafío es sostener ese estatus en el tiempo, que ganen algo visible y que su opinión cambie cosas. Las ideas van de menor a mayor esfuerzo.</p>
+<ul>
+<li><strong>Un grupo con nombre propio.</strong> No es "la capacitación de <strong>UiFlou</strong>": son "Los 20" o el nombre que elijamos, con credencial y lugar en la landing. Ser parte del primer grupo es un estatus.</li>
+<li><strong>Invitación que no parece un mail corporativo.</strong> Un video personal de un referente comercial, con el nombre de cada profesional, en lugar de un comunicado.</li>
+<li><strong>Kit físico de bienvenida.</strong> Una caja que se entrega en el lanzamiento con el material clave impreso, la credencial y un detalle de marca. Marca el inicio del programa.</li>
+<li><strong>Desafío de los primeros 30 días.</strong> Metas cortas y concretas (primera oferta de <strong>UiFlou</strong> en 7 días, primer cierre en 30) con avance visible en el canal.</li>
+<li><strong>El escenario del mes.</strong> Cada profesional que vendió cuenta su caso en 10 minutos en el presencial.</li>
+<li><strong>"Lo pediste, lo hicimos".</strong> Cada update del canal muestra un cambio que salió de su feedback. Es la prueba de que el presencial sirve.</li>
+<li><strong>Línea directa.</strong> Acceso a un referente técnico de <strong>UiFlou</strong> para resolver casos complejos en el día, solo para este grupo.</li>
+<li><strong>Presencial con formato de taller.</strong> Casos reales, grabación y un invitado distinto cada mes (un cliente, un referente de siniestros, alguien de dirección comercial), no una reunión de seguimiento.</li>
+</ul>
+<p>A definir: el presupuesto de premios del escenario del mes y si además hay un incentivo comercial (comisión o ranking).</p>
+</section>
+
+<section id="canal">
+<h2>Canal, métricas y próximos pasos</h2>
+<p>Para 20 personas, WhatsApp funciona mejor que una newsletter: un mail se pierde en la bandeja, un mensaje no. Proponemos una Comunidad de WhatsApp con dos espacios: un canal de anuncios donde escribimos solo nosotros, con un update por semana el mismo día, y un grupo de conversación para dudas entre pares. Cada mes, el resumen del canal pasa a la sección Novedades de la landing.</p>
+<p class="sub">Métricas a seguir</p>
+<div class="tw"><table>
+<thead><tr><th>Métrica</th><th>Cómo se mide</th><th>Meta</th></tr></thead>
+<tbody>
+<tr><td>Profesionales activos</td><td>Completaron el checklist de onboarding</td><td>A definir</td></tr>
+<tr><td>Ofertas de <strong>UiFlou</strong> realizadas</td><td>Reporte comercial por profesional</td><td>A definir</td></tr>
+<tr><td>Ventas cerradas</td><td>Reporte comercial por profesional</td><td>A definir</td></tr>
+<tr><td>Asistencia a presenciales</td><td>Confirmados contra presentes</td><td>A definir</td></tr>
+<tr><td>Pedidos de material</td><td>Formulario de la landing</td><td>Sin meta: sirve para detectar qué falta</td></tr>
+<tr><td>Casos de éxito grabados</td><td>Videos publicados en la landing</td><td>A definir</td></tr>
+</tbody></table></div>
+</section>
+
+</main>
+
+<footer><div class="in">
+<img src="logo-uiflou.png" alt="UiFlou">
+<span>[UiFlou] × La Segunda ART</span>
+</div></footer>
+</body>
+</html>
